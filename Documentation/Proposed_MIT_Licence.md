@@ -5,7 +5,7 @@ For institutional and author review. The grant below has no effect unless the ri
 ```text
 MIT License
 
-Copyright (c) [year] [confirmed rights holder]
+Copyright (c) 2026 [confirmed rights holder]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
