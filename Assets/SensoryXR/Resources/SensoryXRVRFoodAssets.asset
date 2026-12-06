@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c23b5eb86278e45c3a76e9eb508717d2, type: 3}
+  m_Name: SensoryXRVRFoodAssets
+  m_EditorClassIdentifier: Assembly-CSharp::SensoryXRVRFoodAssets
+  foods:
+  - {fileID: 4506147045173030055, guid: 814c76d625f364746b7ad860c993ab37, type: 3}
+  - {fileID: 4506147045173030055, guid: 09d1ad3c51381465b87075110d22b6a5, type: 3}
+  - {fileID: 4506147045173030055, guid: 1a3465d526eb54a3cb6a2cbd41b84c55, type: 3}
+  - {fileID: 4506147045173030055, guid: 100fe8c2d17e14e21848e49852c6416b, type: 3}
+  - {fileID: 4506147045173030055, guid: dd3f73f6d89a144a88f9d08f65604e7d, type: 3}
+  - {fileID: 4506147045173030055, guid: 8b34310f38fe440adb5adcc942ae28c6, type: 3}
+  - {fileID: 4506147045173030055, guid: b50d74261b58144dab58b8f85e42ace9, type: 3}
+  - {fileID: 4506147045173030055, guid: 36958cd585138461687cf47ebc067b1b, type: 3}
+  - {fileID: 4506147045173030055, guid: 42c529fdd57584aa380098220d71be58, type: 3}
+  - {fileID: 4506147045173030055, guid: 17ad03f70d9ff4060a4974a5ca3783fc, type: 3}
+  - {fileID: 4506147045173030055, guid: eed9338de37be4dde86fe46cde91787a, type: 3}
+  - {fileID: 4506147045173030055, guid: 0bd0a68d18ca84669beb4b8ece45e2c9, type: 3}
+  - {fileID: 4506147045173030055, guid: b3954d2a14fb6473996a766c4b9ea767, type: 3}
+  - {fileID: 4506147045173030055, guid: 76809db462355434abe630b2d0c6bb21, type: 3}
+  - {fileID: 4506147045173030055, guid: a8023a8cd3eb14c159e2e1782150194a, type: 3}
+  - {fileID: 4506147045173030055, guid: 51fe5edc656d74feca0bc26580d636ce, type: 3}

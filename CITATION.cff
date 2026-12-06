@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use SensoryXR, cite this software and record the exact Git commit used in your study."
+title: "SensoryXR"
+type: software
+authors:
+  - family-names: "Zulkarnain"
+    given-names: "Abdul Hannan Bin"
+    affiliation: "Hungarian University of Agriculture and Life Sciences"
+abstract: "A methodological framework for operationalising the Reality–Virtuality Continuum in food sensory and consumer science."
+repository-code: "https://github.com/MATESensoryVR/SensoryXR"
+keywords:
+  - Reality–Virtuality Continuum
+  - food sensory science
+  - consumer science
+  - augmented reality
+  - augmented virtuality
+  - virtual reality

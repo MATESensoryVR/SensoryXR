@@ -1,0 +1,65 @@
+# Unity-generated local data
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+/ExportedObj/
+/Assets/_Recovery/
+/Assets/TutorialInfo/
+/Assets/Readme.asset*
+/Assets/XR 1/
+
+# Restore separately under the applicable licences
+/Assets/Zeps3D/
+/Assets/Zeps3D.meta
+/Assets/Brick Project Studio/
+/Assets/Brick Project Studio.meta
+/Assets/SensoryXR/ImportedBlockD/
+/Assets/SensoryXR/ImportedBlockD.meta
+/Assets/SensoryXR/Resources/ContinuumHome/
+/Assets/SensoryXR/Resources/ContinuumHome.meta
+/Assets/SensoryXR/Resources/FoodLabels/
+/Assets/SensoryXR/Resources/FoodLabels.meta
+/Assets/SensoryXR/Resources/SensoryXRLight/Icons.bytes*
+/Assets/SensoryXR/Resources/SensoryXRLight/Lab360*.jpg*
+/Assets/SensoryXR/Editor/
+/Assets/SensoryXR/Editor.meta
+
+# Installers, recordings, keystores, local configuration and backups
+*.apk
+*.aab
+*.unitypackage
+*.mp4
+*.mov
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.pem
+*.env
+.env.*
+*.bak
+*.bak.meta
+*.orig
+*.swp
+*~
+mono_crash*.*
+
+# IDE and platform caches
+.DS_Store
+Thumbs.db
+/[Uu]ser[Pp]references/
+/.vscode/
+/.idea/
+/.vs/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
